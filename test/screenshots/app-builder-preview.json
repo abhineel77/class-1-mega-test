@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Class 1 Mega Test",
+      "hasCanvas": false,
+      "bodyTextLen": 298,
+      "bodyTextHash": "e5c968db1105afd48586bdfc7e68e786d47310ef7bbb127718d13b5bc8983372",
+      "bodyTextPrefix": "PAPER TEST · 50 QUESTIONS Class 1 Mega Test English grammar, mat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Class 1 Mega Test",
+      "hasCanvas": false,
+      "bodyTextLen": 298,
+      "bodyTextHash": "e5c968db1105afd48586bdfc7e68e786d47310ef7bbb127718d13b5bc8983372",
+      "bodyTextPrefix": "PAPER TEST · 50 QUESTIONS Class 1 Mega Test English grammar, mat",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

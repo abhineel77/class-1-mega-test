@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+
+  --color-bg: #f4efe4;
+  --color-bg-deep: #e7dfd0;
+  --color-surface: #fffdf8;
+  --color-ink: #1c2822;
+  --color-muted: #5d6b63;
+  --color-line: #ddd4c4;
+  --color-primary: #1b6b58;
+  --color-primary-ink: #f4fbf8;
+  --color-accent: #c86a2e;
+  --color-ok: #1d7a4a;
+  --color-ok-soft: #e5f5ec;
+  --color-bad: #b23b32;
+  --color-bad-soft: #fbeceb;
+  --color-skip: #8a6a28;
+  --color-skip-soft: #f8f0dc;
+  --radius: 1rem;
+}
+
+@layer base {
+  html {
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background:
+      radial-gradient(ellipse 80% 50% at 100% -10%, color-mix(in oklab, var(--color-primary) 14%, transparent), transparent 55%),
+      radial-gradient(ellipse 60% 40% at -10% 110%, color-mix(in oklab, var(--color-accent) 16%, transparent), transparent 50%),
+      var(--color-bg);
+    min-height: 100%;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
